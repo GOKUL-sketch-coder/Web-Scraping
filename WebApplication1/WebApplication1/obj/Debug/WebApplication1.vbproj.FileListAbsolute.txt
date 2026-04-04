@@ -1,0 +1,8 @@
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\bin\WebApplication1.dll
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\bin\WebApplication1.pdb
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\bin\WebApplication1.xml
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\obj\Debug\WebApplication1.Resources.resources
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\obj\Debug\WebApplication1.vbproj.GenerateResource.Cache
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\obj\Debug\WebApplication1.dll
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\obj\Debug\WebApplication1.xml
+C:\Users\gk955\OneDrive\Desktop\WebScraping\WebApplication1\WebApplication1\obj\Debug\WebApplication1.pdb

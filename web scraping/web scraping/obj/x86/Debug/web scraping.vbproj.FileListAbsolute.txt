@@ -1,0 +1,8 @@
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\bin\Debug\web scraping.exe
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\bin\Debug\web scraping.pdb
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\bin\Debug\web scraping.xml
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\obj\x86\Debug\web_scraping.Resources.resources
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\obj\x86\Debug\web scraping.vbproj.GenerateResource.Cache
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\obj\x86\Debug\web scraping.exe
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\obj\x86\Debug\web scraping.xml
+C:\Users\gk955\OneDrive\Desktop\projects\WebScraping\web scraping\web scraping\obj\x86\Debug\web scraping.pdb
